@@ -2,8 +2,7 @@
   "appName": "Afghan Citizens Resettlement Scheme",
   "theme": "govUK",
   "behaviours": [
-    "hof/components/clear-session",
-    "hof/components/session-timeout-warning"
+    "hof/components/clear-session"
   ],
   "build": {
     "watch": {
